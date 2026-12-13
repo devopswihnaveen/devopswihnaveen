@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### 🚀 DevSecOps Engineer | Cloud Infrastructure | CI/CD Automation | AWS & Azure
+### 🚀 Senior DevOps Engineer | Cloud Architecture | DevSecOps | SRE | Platform Engineering | AIOps
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveenvelanati/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devopswihnaveen)
@@ -16,120 +16,92 @@
 
 ## 🎯 About Me
 
-Results-driven **DevSecOps Engineer** with **4+ years of hands-on experience** in cloud infrastructure automation, CI/CD pipeline optimization, and container orchestration across **AWS and Azure** environments. Proven track record of reducing deployment times by 40%, cutting infrastructure costs by 15%, and eliminating 85% of manual deployment effort through Infrastructure-as-Code and GitOps practices. Expert in embedding security throughout the SDLC using SAST, DAST, Trivy, and SonarQube, and in architecting event-driven, serverless, and microservices-based platforms that scale reliably in production.
+I'm a **Senior DevOps Engineer with 5+ years of overall IT experience**, including 4+ years in cloud and DevOps engineering. I build secure, reliable and cost-efficient AWS infrastructure, automate software delivery, and mentor junior engineers.
 
-### 💼 Current Focus
-- 🔹 **Cloud Infrastructure**: AWS & Azure architecture, multi-account design, cost optimization
-- 🔹 **Automation**: Infrastructure as Code (Terraform, CloudFormation, Pulumi, Ansible), CI/CD pipelines
-- 🔹 **Container Orchestration**: Kubernetes (EKS, RBAC, Network Policies), Docker, Helm, Kustomize, Istio
-- 🔹 **GitOps**: ArgoCD, Jenkins, GitHub Actions, GitLab CI
-- 🔹 **DevSecOps**: SAST/DAST, Trivy, SonarQube, Checkov, OWASP ZAP, IAM least privilege, MFA
-- 🔹 **Observability**: Prometheus, Grafana, ELK Stack, Datadog, PagerDuty, distributed tracing
+My focus is on bridging **Cloud Architecture, Platform Engineering, DevSecOps, Site Reliability Engineering (SRE), Observability and AIOps** to improve production reliability and developer experience.
 
-### 🌟 Key Highlights
 ```yaml
-experience: 4+ years
-current_role: Sr. DevOps Engineer @ Metapercept Technology Services LLP
-current_project: met-R (Enterprise Document Conversion Platform) & AI/MCP Platform Initiatives
-availability: Immediate Joiner
-preferences: Remote / Hybrid / Onsite
+current_role: Senior DevOps Engineer
+company: MetaPercept Technology Services LLP
 location: Pune, India
-open_to: DevSecOps, Cloud Engineering, DevOps, SRE, Platform Engineering roles
+primary_cloud: AWS
+experience: 5+ years overall IT
+notice_period: 90 days (early release subject to approval)
+open_to: [Senior DevOps, DevOps Lead, SRE, Platform Engineer, Cloud Architecture]
+work_preferences: [Remote, Hybrid, Onsite]
 ```
 
----
+## 🏆 Engineering Impact
 
-## 🏆 Professional Achievements
+| Metric | Reported outcome |
+|---|---:|
+| Deployment time reduction | 40% |
+| Manual deployment effort reduction | 85% |
+| Infrastructure cost reduction | 15% |
+| Infrastructure provisioning effort reduction | 70% |
+| Improved deployment accuracy | 60% |
+| Reduction in recurring infrastructure incidents | 50% |
+| Assigned performance targets achieved | 95% |
 
-<table>
-<tr>
-<td width="50%">
+**Stellar Performance Award** — Recognized for Cloud and DevOps ownership, cross-functional collaboration and infrastructure cost optimization.
 
-### 📊 Performance Metrics
-- ✅ **40%** reduction in deployment times
-- ✅ **15%** reduction in infrastructure costs
-- ✅ **85%** of manual deployment effort eliminated
-- ✅ **70%** reduction in provisioning effort via Terraform automation
-- ✅ **60%** improved deployment accuracy with GitOps/ArgoCD
-- ✅ **50%** reduction in recurring infrastructure incidents
+## 🛠️ Technical Skills
 
-</td>
-<td width="50%">
+| Domain | Technologies and practices |
+|---|---|
+| Cloud & architecture | AWS EC2, EKS, ECS, S3, RDS, Lambda, API Gateway, CloudFront, VPC, IAM, SQS, SNS, Step Functions, Route 53, CloudTrail, high availability, multi-account architecture |
+| CI/CD & GitOps | GitHub Actions, Jenkins, GitLab CI, Argo CD, reusable workflows, rollback, blue-green and canary releases |
+| Infrastructure as Code | Terraform, CloudFormation, Ansible, Pulumi, modular IaC, remote state |
+| Containers | Docker, Kubernetes, Helm, Kustomize, Istio, RBAC, network policies |
+| DevSecOps | SonarQube, Trivy, Gitleaks, Semgrep, CodeQL, Checkov, OWASP ZAP, SAST, DAST, dependency scanning, KMS, WAF, Secrets Manager, MFA |
+| Observability | Prometheus, Grafana, CloudWatch, ELK, Datadog, PagerDuty |
+| SRE & AIOps initiatives | Mimir, Loki, Tempo, OpenTelemetry, Alloy, PromQL, LogQL, TraceQL, SLI/SLO/SLA, error budgets, AI-assisted RCA |
+| Web quality & security | HTTP security headers, Lychee link checking, Google Lighthouse, OWASP best practices |
+| Data & scripting | Python, Bash, Shell, YAML, JSON, MySQL, PostgreSQL, MongoDB, Redis, S3 multipart uploads |
+| Governance & leadership | GitHub rulesets, CODEOWNERS, PR reviews, Jira, Confluence, mentoring, task delegation |
 
-### 🎖️ Key Accomplishments
-- ✨ Zero critical security vulnerabilities via SAST/DAST, Trivy & SonarQube in CI/CD
-- ✨ Architected per-customer, EC2-based isolated document processing infrastructure
-- ✨ Standardized reusable CI/CD pipelines across API Gateway, Frontend & backend services
-- ✨ Governed GitHub Organization: branch protection, CODEOWNERS, access controls
-- ✨ Built AWS Bedrock-integrated, multi-client Terraform infrastructure
+## 🔭 Observability, SRE & AIOps
 
-</td>
-</tr>
-</table>
+My current initiatives focus on scalable telemetry collection, service reliability and engineer-validated AI-assisted incident investigation.
 
----
-
-## 🛠️ Technical Skills & Expertise
-
-### ☁️ Cloud & Architecture (AWS & Azure)
-```
-AWS: EC2 • EKS • ECS • S3 • RDS • Lambda • API Gateway • CloudFront
-VPC • IAM • SQS • SNS • Step Functions • Route53 • CloudTrail • CloudWatch
-Multi-Account Architecture • High Availability • Auto Scaling • Azure
-```
-
-### 🔄 CI/CD & DevOps
-```
-Jenkins • GitHub Actions • GitLab CI • GitOps (ArgoCD)
-Release Management • Blue-Green & Canary Deployments
-```
-
-### 🏗️ Infrastructure as Code
-```
-Terraform (Modular IaC, Remote State, Workspaces) • AWS CloudFormation
-Ansible (Configuration Management) • Pulumi
+```mermaid
+flowchart LR
+    A[Applications and infrastructure] --> B[OpenTelemetry / Alloy]
+    B --> C[Grafana Mimir - Metrics]
+    B --> D[Grafana Loki - Logs]
+    B --> E[Grafana Tempo - Traces]
+    C --> F[Grafana dashboards and alerts]
+    D --> F
+    E --> F
+    F --> G[AI-assisted incident investigation]
+    G --> H[Engineer-validated RCA and remediation]
 ```
 
-### 📦 Containers & Orchestration
-```
-Docker • Kubernetes (EKS, RBAC, Scaling, Network Policies)
-Helm • Kustomize • Istio Service Mesh
+*Target architecture for ongoing observability and AIOps initiatives; not a claim that every component is deployed in production.*
+
+- Centralized metrics, logs and distributed traces; telemetry correlation and anomaly detection initiatives.
+- SLI/SLO/SLA framework proposals for availability, latency, conversion success and job completion.
+- Error budget tracking, multi-window burn-rate alerting and actionable runbooks.
+- AI agents for incident triage and structured RCA reports, with human validation before remediation.
+
+## 🔐 Secure Software Delivery & Governance
+
+```mermaid
+flowchart TD
+    A[Code change and Jira reference] --> B[Pull request]
+    B --> C[Peer and technical lead review]
+    B --> D[Security and quality checks]
+    C --> E[DevOps final approval]
+    D --> E
+    E --> F[Build and deploy]
+    F --> G[Monitoring and rollback readiness]
 ```
 
-### 🔒 Security & DevSecOps
-```
-IAM RBAC • AWS KMS • Secrets Manager • AWS WAF
-SAST • DAST • Trivy • SonarQube • Checkov • OWASP ZAP
-Least Privilege • MFA • NACLs
-```
-
-### 📊 Monitoring & Observability
-```
-Prometheus • Grafana • ELK Stack (Elasticsearch, Logstash, Kibana)
-AWS CloudWatch • Datadog • PagerDuty • Distributed Tracing
-```
-
-### ⚡ Event-Driven & APIs
-```
-S3 • Lambda • SQS • SNS • API Gateway (REST/JWT)
-Step Functions • Asynchronous Workflows • Webhook Integrations
-```
-
-### 🗄️ Databases & Storage
-```
-MySQL • MongoDB • Redis (ElastiCache) • Amazon RDS
-S3 (Lifecycle Policies, Versioning, Multipart Uploads)
-```
-
-### 💻 Programming & Scripting
-```
-Python • Bash • Shell Scripting • YAML • JSON • DITA-XML
-```
-
-### 🤝 Version Control & Collaboration
-```
-Git • GitHub • GitLab • Bitbucket • Confluence • Jira • Agile / Scrum
-```
+- Enforce branch protection, CODEOWNERS, access controls and mandatory PR reviews.
+- Integrate secrets, dependency, static analysis and container vulnerability scans into CI/CD quality gates.
+- Implement HTTP security headers and secure configuration practices across applications.
+- Automate broken-link validation with Lychee and website quality audits with Google Lighthouse.
+- Use least-privilege IAM, controlled deployments and documented rollback procedures.
 
 ---
 
@@ -153,10 +125,10 @@ Professional portfolio showcasing cloud engineering expertise with global conten
 **Technologies:** `AWS S3` `CloudFront` `Route53` `ACM` `GitHub Actions` `HTML/CSS/JS`
 
 **Key Features:**
-- Sub-100ms global response time
-- 99.99% uptime SLA
+- CDN-backed global content delivery
+- High-availability design
 - Automated CI/CD pipeline
-- Cost-optimized architecture (~$1/month)
+- Cost-conscious static hosting
 
 </details>
 
@@ -207,12 +179,11 @@ Professional portfolio showcasing cloud engineering expertise with global conten
 **Technologies:** `AWS S3` `CloudFront` `Route53` `ACM` `GitHub Actions` `HTML/CSS/JS`
 
 **Key Features:**
-- Sub-100ms global response time
-- 99.99% uptime SLA
+- CDN-backed global content delivery
+- High-availability design
 - Automated CI/CD pipeline
-- Cost-optimized architecture (~$1/month)
+- Cost-conscious static hosting
 - Fully responsive design
-- ATS-friendly structure
 
 **Live Demo:** [https://ve.naveencloud.in](https://ve.naveencloud.in)
 
@@ -495,181 +466,84 @@ Real-world interview questions with detailed explanations and hands-on scenarios
 
 ## 💼 Professional Experience
 
-### 🔹 Sr. DevOps Engineer
-**Metapercept Technology Services LLP** | Pune, India  
-📅 March 2026 – Present  
-*Project: met-R (Enterprise Document Conversion Platform) | AI & MCP Platform Initiatives*
+### Senior DevOps Engineer | MetaPercept Technology Services LLP
+**Pune, India · March 2026 – Present**  
+*met-R — Enterprise Document Conversion Platform | AI & MCP Platform Initiatives*
 
-**Key Responsibilities & Achievements:**
-- Designed and standardized reusable CI/CD pipelines across API Gateway, Frontend, Converter Services, and Server Admin, improving deployment consistency
-- Built deployment automation including security scanning, emergency rollback, JIRA-integrated workflows, and controlled manual deployment mechanisms
-- Containerized and onboarded multiple services, improving deployment reliability and environment consistency
-- Drove Kubernetes adoption: deployment manifests, security best practices, and EKS deployment strategy
-- Expanded IaC with Terraform for multi-client, multi-environment infrastructure and AWS Bedrock integrations, reducing provisioning effort by 70%
-- Established and governed the metR-Phase2 GitHub Organization (branch protection, CODEOWNERS, access management)
-- Engineered a per-customer deployment model with isolated EC2-based converter engines, secured via JWT-based API Gateway authentication
-- Implemented monitoring and observability using CloudWatch Logs, custom metrics, and real-time alerting
-- Conducted AWS cloud cost optimization reviews and governance controls to maintain spending within budget
+- Own AWS infrastructure, CI/CD, security, production troubleshooting and cost governance.
+- Mentor junior engineers, delegate technical tasks and review deliverables.
+- Standardize reusable GitHub Actions pipelines across API Gateway, frontend, converters and server administration.
+- Enforce peer and lead PR reviews, DevOps final merge approvals and security quality gates.
+- Expand Terraform automation for multi-client environments and AWS Bedrock integrations; design isolated customer infrastructure with JWT-secured API Gateway access.
+- Implement CloudWatch metrics, logs and alerting; advance Mimir, Loki, Tempo and OpenTelemetry initiatives.
+- Develop SLI/SLO/SLA proposals and use AI agents to assist incident investigation and RCA preparation.
+- Implement application security headers, Lychee checks and Lighthouse audits; contribute to EKS adoption and SOC 2 technical readiness.
 
----
+### DevOps Engineer | Freelance
+**Hyderabad, India · November 2025 – February 2026**
 
-### 🔹 Cloud Engineer
-**Zerocode Innovations Private Limited** | Hyderabad, India  
-📅 June 2022 – November 2025  
-*Project: Zerocode (Low-Code Automation & Integration Platform)*
+- Deployed and maintained the Venkateswara Electricals business website on AWS.
+- Automated deployments, DNS, TLS, infrastructure configuration and monitoring; supported Nginx, Docker and troubleshooting.
 
-**Key Responsibilities & Achievements:**
-- Engineered and maintained CI/CD pipelines with GitHub Actions across dev/staging/production, reducing deployment time by 40% and eliminating 85% of manual effort
-- Deployed GitOps-based Kubernetes workloads using ArgoCD across 4+ environments, improving deployment accuracy by 60%
-- Optimized high-volume data ingestion using AWS S3 multipart uploads (10GB+) with Python for fault-tolerant file transfers
-- Built cloud-native architecture on AWS (EC2, Auto Scaling, ALB, Lambda, CloudFront, S3, RDS) for highly available workloads
-- Enabled event-driven workflow automation integrating Lambda, S3, and API Gateway
-- Standardized IaC with Terraform and configuration management with Ansible
-- Enforced IAM RBAC and least-privilege access, automating policy management with Terraform
-- Strengthened security via MFA, access-log monitoring, and network-level controls (VPC, Security Groups, NACLs)
-- Reduced recurring infrastructure issues by 50% through post-incident RCA
-- Enhanced observability using Prometheus, Grafana, and the ELK Stack
+### Cloud Engineer | Zerocode Innovations Private Limited
+**Hyderabad, India · June 2022 – November 2025**
 
----
+- Built GitHub Actions pipelines across development, staging and production, reducing deployment time by 40% and manual effort by 85%.
+- Deployed GitOps workloads using Argo CD across multiple environments.
+- Designed highly available AWS infrastructure and automated provisioning with Terraform and Ansible.
+- Optimized large S3 multipart transfers using Python and built event-driven integrations.
+- Strengthened IAM and network security; improved monitoring using Prometheus, Grafana and ELK.
+- Reduced recurring infrastructure incidents by 50% through RCA and preventive remediation.
 
-## 🏅 Key Achievements
+### Linux & Windows Administrator | Nextgen Multitouch Pvt. Ltd.
+**Hyderabad, India · November 2020 – May 2022**
 
-| Category | Highlight |
-|---|---|
-| **Cloud Modernization** | Modernized legacy infrastructure into a fully automated, scalable cloud environment using Terraform and AWS, achieving a 15% reduction in overall infrastructure costs |
-| **Deployment Efficiency** | Eliminated 85% of manual deployment effort and cut deployment time by 40% through standardized CI/CD pipelines with GitHub Actions and ArgoCD |
-| **Security Excellence** | Achieved zero critical security vulnerabilities in production by integrating SAST, DAST, Trivy, and SonarQube into all CI/CD pipelines |
-| **Cost Optimization** | Reduced NAT Gateway and infrastructure costs via S3 lifecycle policies, EC2 right-sizing, and VPC endpoint routing |
-| **Customer Onboarding** | Reduced customer onboarding provisioning time from hours to under 1 hour with fully automated Terraform + GitHub Actions workflows |
-| **Incident Reduction** | Reduced recurring infrastructure incidents by 50% through post-incident RCA and proactive monitoring with Prometheus/Grafana |
-
-**🏆 Achievement:** Earned the exclusive **"Stellar Performance Award"** for establishing overall ownership of the Cloud and DevOps team, driving cross-functional alignment, and executing infrastructure cost-optimization strategies.
+- Managed Linux and Windows installation, configuration, patching, monitoring and troubleshooting.
+- Automated routine administration using Shell, PowerShell and batch scripts; supported releases and incident resolution.
 
 ---
 
-## 📜 Certifications
+## 📚 Learning & Professional Development
 
-- ☁️ AWS Certified Solutions Architect
-- ☁️ AWS Cloud Practitioner Essentials
-- 🤖 Generative AI For Executives
-
----
+- AWS Cloud Practitioner Essentials — training
+- Generative AI for Executives — training
+- Current learning: AWS advanced networking, Azure fundamentals, Kubernetes security, FinOps, platform engineering, AI agents and MCP.
 
 ## 🎓 Education
 
-**Bachelor of Technology**  
+**Bachelor of Technology (Civil Engineering)**  
 Prakasam Engineering College, Kandukur | JNTU-Kakinada  
-📅 2016 – 2020
+2016–2020
 
----
-
-## 📈 GitHub Statistics
+## 📈 GitHub Activity
 
 <div align="center">
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=devopswihnaveen&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution graph" />
 
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=devopswihnaveen&theme=github-compact&hide_border=true&area=true" alt="Contribution Graph" />
-</p>
-
-</div>
-
-## 📌 Quick Stats
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=devopswihnaveen&color=blue&style=flat-square&label=Profile+Views" />
-  <img src="https://img.shields.io/github/followers/devopswihnaveen?style=flat-square&color=blue&label=Followers" />
-  <img src="https://img.shields.io/github/stars/devopswihnaveen?style=flat-square&color=blue&label=Stars" />
-</p>
-</div>
-
----
-
-**Note:** Statistics are generated dynamically and may take a moment to load. If images don't appear immediately, please refresh the page.
-
----
-
-## 🎯 What I'm Working On
-
-```yaml
-current_projects:
-  - name: "Multi-cloud Terraform modules"
-    status: "In Progress"
-    tech: ["Terraform", "AWS", "Azure"]
-  
-  - name: "Kubernetes security hardening"
-    status: "Active"
-    tech: ["Kubernetes", "OPA", "Falco"]
-  
-  - name: "GitOps workflow optimization"
-    status: "Ongoing"
-    tech: ["ArgoCD", "Flux", "Helm"]
-
-learning:
-  - "AWS Advanced Networking"
-  - "Service Mesh (Istio)"
-  - "FinOps practices"
-  - "Platform Engineering"
-```
-
----
-
-## 📫 Let's Connect!
-
-I'm always open to discussing **Cloud Architecture**, **DevOps**, **Kubernetes**, **Platform Engineering**, and collaboration opportunities.
-
-<div align="center">
-
-### 📧 Email
-[naveenkumarvelanati@gmail.com](mailto:naveenkumarvelanati@gmail.com)
-
-### 💼 Professional Links
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/naveenvelanati/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=google-chrome)](http://portfolio.naveencloud.in/)
-[![HashNode](https://img.shields.io/badge/Blog-Read-2962FF?style=for-the-badge&logo=hashnode)](https://hashnode.com/@naveenvelanati)
-
-### 📍 Location
-Pune, Maharashtra, India
-
-### 💡 Status
-```
-+ Immediate Joiner
-+ Open to Remote/Hybrid/Onsite
-+ Available for Full-Time / Freelance / Contract work
-```
+![Profile views](https://komarev.com/ghpvc/?username=devopswihnaveen&color=blue&style=flat-square)
+![Followers](https://img.shields.io/github/followers/devopswihnaveen?style=flat-square)
+![Stars](https://img.shields.io/github/stars/devopswihnaveen?style=flat-square)
 
 </div>
 
----
+## 📫 Let's Connect
 
-## 🌟 Support My Work
+I'm open to discussing cloud architecture, secure delivery, production reliability, platform engineering and technical leadership opportunities.
 
-If you find my projects useful or insightful:
-- ⭐ **Star** the repositories
-- 🔗 **Connect** on LinkedIn
-- 📢 **Share** with your network
-- 💬 **Open** issues or discussions
-- 🤝 **Contribute** to projects
+- [LinkedIn](https://www.linkedin.com/in/naveenvelanati/)
+- [Portfolio](http://portfolio.naveencloud.in/)
+- [Hashnode](https://hashnode.com/@naveenvelanati)
+- [Email](mailto:naveenkumarvelanati@gmail.com)
+
+If my repositories help you, feel free to star them, open an issue or contribute.
 
 ---
 
 <div align="center">
 
-### 💭 Quote
+**Build securely. Automate consistently. Operate reliably.**
 
-*"Automation is not about replacing humans; it's about empowering them to focus on what truly matters."*
-
----
-
-**⚡ Fun Fact:** I automated my coffee breaks by setting up a reminder bot that also checks if the CI/CD pipeline is green ☕🤖
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=devopswihnaveen&color=brightgreen&style=for-the-badge)
-
-**© 2026 Naveen Kumar Velanati. All rights reserved.**
-
-*Built with ❤️ and lots of ☕*
+© 2026 Naveen Kumar Velanati
 
 </div>
